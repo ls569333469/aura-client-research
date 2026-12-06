@@ -1,0 +1,48 @@
+# --- 凭据与运行时数据（绝对不入库）---
+.env
+.env.*
+!.env.example
+*.har
+*.jsonl
+last_login.json
+redeem_net.json
+profile_invite_net.json
+trace_login.json
+trace_native.json
+ui_final_requests.json
+us_batch_result.json
+*.pem
+*.key
+*.p12
+
+# --- 截图与抓包证据 ---
+*.png
+*.jpg
+*.webp
+*.mp4
+
+# --- 反编译产物 / 工具链（体积巨大）---
+out/
+jadx/
+jre17/
+apk/
+apk_out/
+smali*/
+*.apk
+*.dex
+*.jar
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# --- 编辑器 / 系统 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
